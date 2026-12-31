@@ -1,0 +1,25 @@
+24
+H 1 1 SITE Locale
+H 1 6 CANS Soup containers
+H 3 1 BEES Nectar gatherers
+H 3 6 SIDE Fries or slaw
+H 4 4 ANT Household pest
+H 5 1 IDAS Belonging to Ida
+H 5 6 AXIS ___ of Evil
+H 6 4 SUN Morning riser
+H 7 1 IDLY Lazily
+H 7 6 DEER Buck or doe
+H 9 1 EAST Sunrise direction
+H 9 6 READ You do this with a book
+V 1 1 SUB Long sandwich
+V 1 3 TEE Casual top
+V 1 7 ALI ___ Baba
+V 1 9 SEE Observe
+V 3 2 ENDED Concluded
+V 3 4 SASSY Cheeky
+V 3 6 STAND Don't sit
+V 3 8 DRIVE Tee off
+V 7 1 IVE "If ___ said it once..."
+V 7 3 LOS ___ Angeles
+V 7 7 EVE New Year's ___
+V 7 9 RED Scarlet or Maroon
